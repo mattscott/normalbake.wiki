@@ -1,0 +1,1 @@
+MIT licensed · [Repository](https://github.com/mattscott/normalbake) · [Issues](https://github.com/mattscott/normalbake/issues) · [Security](https://github.com/mattscott/normalbake/blob/main/SECURITY.md)
